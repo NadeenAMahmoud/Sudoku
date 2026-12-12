@@ -19,6 +19,11 @@ Unlike naive backtracking, this solver utilizes heuristics to drastically reduce
 
 ## Installation
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/sudoku-csp-visualizer.git](https://github.com/YOUR_USERNAME/sudoku-csp-visualizer.git)
+```bash
+git clone https://github.com/NadeenMahmoud-DSAI/Sudoku.git
+cd Sudoku
+pip install -r requirements.txt
+python Sudoku.py
+```
+
+The puzzle is defined at the bottom of `Sudoku.py` as a 9 × 9 list (0 = empty). Edit it to solve a different grid.
